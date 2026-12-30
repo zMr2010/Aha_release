@@ -1,22 +1,31 @@
-# 阿哈提醒 3.3.5
+# 阿哈提醒 3.3.6
 
-[打开网页版](https://aha.517group.cn/) · [下载 Mac 版](https://github.com/zMr2010/Aha_release/releases/tag/v3.3.5)
+[打开网页版](https://aha.517group.cn/) · [下载 Mac 版](https://github.com/zMr2010/Aha_release/releases/tag/v3.3.6)
 
 阿哈提醒把日程、待办和通知放在一起。在「今天」写下要做的事，在「日程」看课表和截止日期，在「记录」里找回原文。只在 Mac 上用提醒，可以跳过注册、飞书和模型配置。
 
 ## 通过飞书开始使用
 
 1. [打开飞书里的阿哈](https://applink.feishu.cn/client/bot/open?appId=cli_ab8d7ab53db8dcec)，私聊发送「使用阿哈」。
-2. 打开回复里的下载页，安装后点「连接飞书 → 使用阿哈机器人」。粘贴 10 分钟内有效的邀请码，点「绑定邀请码」。
+2. 打开回复里的下载页，安装后点「多端同步 → 飞书同步 → 使用阿哈机器人」。粘贴 10 分钟内有效的邀请码，点「绑定邀请码」。
 3. 核对默认勾选的权限，点「申请权限并开启读取」，用领取邀请码的同一飞书账号在飞书确认。首次核验通过后，获准的日历会出现在「日程」，历史消息和资料会在后台补齐，可在「记录」搜索。若提示重新授权，可在同一卡片重试。过期后可重新领码。
 
 **组织内已获准使用阿哈的成员无需创建飞书应用。** 每个人只授权读取自己的私聊、群聊和会话资料。只有外部机器人聊天权限的账号受[飞书外部共享限制](https://open.feishu.cn/document/develop-robots/add-bot-to-external-group?lang=zh-CN)，无法通过这个机器人授权读取自己的消息。
 
 安装镜像会跟随 Finder 浅色和深色外观。Mac 和网页登录时可点眼睛显示密码。设置没有待保存输入时可点面板外关闭。
 
-## Mac 3.3.5 更新
+## Mac 3.3.6 更新
 
-- **接入更多模型。** 打开「设置 → 智能整理 → 配置模型」，选择「自备 API」。可直连 OpenAI、Claude / Anthropic、Gemini / Google、DeepSeek 和火山方舟。使用中转站时，按站点的接口格式选服务商，再填写 HTTPS 基础地址和对应的 Key。例如，站点用 Chat Completions 提供 Claude 时，选「OpenAI / 兼容中转」和 Chat Completions 即可。
+- **先核对，再保存。** 在「今天」写一句话或粘贴聊天记录，点「添加提醒」。配置了模型时，AI 会预填类型、事项、截止时间和预计用时。你可以在「设置提醒」里修改或补充，确认后才会保存。取消会保留原稿。没有配置模型时也可以用本机识别、手动补全。
+- **给「下一件事」换背景。** 打开「设置 → 下一件事的背景」，选一张 JPG、PNG 或 WebP 图片，预览后点「应用」。左上角会淡出，右下角保留更多画面。默认跟随图片主色，也能单独关闭取色或恢复默认。图片仅保存在本机。
+- **在「多端同步」查看导入状态。** 「导入作业」和「飞书同步」旁会显示各自上次自动导入的时间。任一来源失效时，入口变黄，设备图标出现红点。打开面板即可查看原因。
+- **更快找到设置。** 「保存频率」移到分钟数旁，「配置模型」直接展开。未配置模型或 API 调用失败时，设置图标会显示红点。
+
+以上界面变化在 Mac 上生效。手机站和安卓同步更新到 3.3.6。启用 AI 识别时，提交的相关文字会发送给所选模型，可能产生费用。
+
+### 3.3.5 的模型连接和付款待办
+
+- **接入更多模型。** 打开「设置 → 配置模型」，选择「自备 API」。可直连 OpenAI、Claude / Anthropic、Gemini / Google、DeepSeek 和火山方舟。使用中转站时，按站点的接口格式选服务商，再填写 HTTPS 基础地址和对应的 Key。例如，站点用 Chat Completions 提供 Claude 时，选「OpenAI / 兼容中转」和 Chat Completions 即可。
 - **从列表里选模型。** 填好后会自动读取当前 Key 可见的模型，点「识别模型」可随时刷新。模型较多时可以搜索。站点没有提供列表时，可手填模型 ID。读取列表不发送聊天。测试和保存会用固定短句核验文字生成，可能产生费用。
 - **对方确认收款后自动完成。** 飞书同步后，如果同一私聊中的收款确认能对应到唯一一笔付款待办，阿哈会标记完成，停止催付。自己说已付、只付了一部分或分不清是哪一笔时，待办会保留。可以在「今天完成」或「记录」核对和恢复。
 - **逾期仍会提醒。** 未完成的限时付款待办在晚上八点后和次日仍会显示。提醒开启时默认每 30 分钟跟进，已调整的间隔继续生效。
@@ -57,22 +66,22 @@
 - 同一条消息里有明确的交付要求时，待办保留要做的事、交付对象和截止时间。点开详情可以核对原文。
 - 本人回复「知道了」可以收起对应的普通知会。待办仍要等交付完成。群里明确说申请表已收齐时，阿哈会结束同群中唯一匹配的提交任务。对象不明、只收齐一部分或提交失败时，会保留任务。
 
-[手机安装页](https://aha.517group.cn/mobile) · [安卓 APK](https://github.com/zMr2010/Aha_release/releases/download/v3.3.5/Aha-Reminders-3.3.5-47-Android.apk) · [安卓校验值](https://github.com/zMr2010/Aha_release/releases/download/v3.3.5/SHA256SUMS-Android)
+[手机安装页](https://aha.517group.cn/mobile) · [安卓 APK](https://github.com/zMr2010/Aha_release/releases/download/v3.3.6/Aha-Reminders-3.3.6-48-Android.apk) · [安卓校验值](https://github.com/zMr2010/Aha_release/releases/download/v3.3.6/SHA256SUMS-Android)
 
 飞书任务和 SpringSense 作业由 Mac 整理。手机通过已连接的 Mac 同步提醒。
 
 ## 安装和升级
 
-**Mac 版 3.3.5（构建 47）** 适用于 macOS 12.3 及以上版本。在苹果菜单的「关于本机」查看芯片或处理器。打开对应的 DMG，把「阿哈提醒」拖到「应用程序」。也可解压同一架构的 ZIP，两种格式选一种即可。
+**Mac 版 3.3.6（构建 48）** 适用于 macOS 12.3 及以上版本。在苹果菜单的「关于本机」查看芯片或处理器。打开对应的 DMG，把「阿哈提醒」拖到「应用程序」。也可解压同一架构的 ZIP，两种格式选一种即可。
 
 | 设备 | 安装镜像 | 压缩包 |
 | --- | --- | --- |
-| Apple 芯片 Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.3.5/Aha-Reminders-3.3.5-macOS-Apple-Silicon.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.3.5/Aha-Reminders-3.3.5-macOS-Apple-Silicon.zip) |
-| Intel Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.3.5/Aha-Reminders-3.3.5-macOS-Intel.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.3.5/Aha-Reminders-3.3.5-macOS-Intel.zip) |
+| Apple 芯片 Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.3.6/Aha-Reminders-3.3.6-macOS-Apple-Silicon.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.3.6/Aha-Reminders-3.3.6-macOS-Apple-Silicon.zip) |
+| Intel Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.3.6/Aha-Reminders-3.3.6-macOS-Intel.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.3.6/Aha-Reminders-3.3.6-macOS-Intel.zip) |
 
-安装包使用固定的自签名证书，未获 Apple 开发者签名与公证。请确认下载来源，使用 `shasum -a 256 文件名` 与 [SHA256SUMS](https://github.com/zMr2010/Aha_release/releases/download/v3.3.5/SHA256SUMS) 核对。首次运行被拦截时，可按 [Apple 官方说明](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)处理，无需关闭系统安全保护。
+安装包使用固定的自签名证书，未获 Apple 开发者签名与公证。请确认下载来源，使用 `shasum -a 256 文件名` 与 [SHA256SUMS](https://github.com/zMr2010/Aha_release/releases/download/v3.3.6/SHA256SUMS) 核对。首次运行被拦截时，可按 [Apple 官方说明](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)处理，无需关闭系统安全保护。
 
-- **3.0.2 至 3.3.4** 打开「设置 → 热更新」，选择「检查更新」。已选择「自动热更」时，阿哈会在后台下载并验证新版，关闭主窗口后等空闲时重启。也可以选择「仅提醒」或「手动」。
+- **3.0.2 至 3.3.5** 打开「设置 → 热更新」，选择「检查更新」。已选择「自动热更」时，阿哈会在后台下载并验证新版，关闭主窗口后等空闲时重启。也可以选择「仅提醒」或「手动」。
 - **3.0.1** 打开「设置 → 软件更新 → 检查更新」，下载后选择「重启并安装」。
 - **3.0.0** 需要手动升级一次。按 ⌘Q 退出后替换原应用，从「应用程序」启动。可在「关于阿哈提醒」确认版本。
 
@@ -82,13 +91,13 @@
 
 实际可读范围受账号权限、组织审批、飞书索引和文件格式限制。部分文件只能显示文件名。已取回的原文和历史版本保存在本机，删除飞书原文不会自动清除本机副本。
 
-**输入关键词只查本机。** 回车或点「AI 汇总」时，阿哈会把选中范围内的相关片段发给所选模型。首次连接时，已配置模型的用户会看到默认勾选的自动整理选项。保留勾选后，筛选出的内容会自动发送给所选模型，可能产生费用。如需从历史材料中找作业，请在「设置 → 智能整理 → 配置模型」选择可用的模型，开启飞书的「用模型整理筛选后的事项」和「记录 → 梦境 → 梦境设置」里的「自动整理梦境」。阿哈会将筛选后的课程线索、时间和原文摘录发给所选模型，按课程核对，再做一次跨日回顾。已过期或证据不足的历史事项留在记录中。
+**输入关键词只查本机。** 回车或点「AI 汇总」时，阿哈会把选中范围内的相关片段发给所选模型。首次连接时，已配置模型的用户会看到默认勾选的自动整理选项。保留勾选后，筛选出的内容会自动发送给所选模型，可能产生费用。如需从历史材料中找作业，请在「设置 → 配置模型」选择可用的模型，开启飞书的「用模型整理筛选后的事项」和「记录 → 梦境 → 梦境设置」里的「自动整理梦境」。阿哈会将筛选后的课程线索、时间和原文摘录发给所选模型，按课程核对，再做一次跨日回顾。已过期或证据不足的历史事项留在记录中。
 
-「自动整理梦境」默认开启。首次历史回顾无需配置付费模型。配置模型后，每日回顾会使用必要的任务、笔记片段和用时信息。模型整理、AI 汇总和追问均可能计费，首次整理可能分多批请求，重试可能再次计费。可在「设置 → 本月费用」查看本机估算，实际费用以服务商账单为准。
+「自动整理梦境」默认开启。首次历史回顾无需配置付费模型。配置模型后，每日回顾会使用必要的任务、笔记片段和用时信息。模型整理、AI 汇总和追问均可能计费，首次整理可能分多批请求，重试可能再次计费。实际费用以服务商账单为准。
 
 ## 可选的 SpringSense Homework
 
-安装并登录 SpringSense Homework 后，在 Mac 设置中选择「连接并自动导入」。两项自动功能可分别关闭。只核对提交状态时也可手动选择要导入的作业。断开后保留已有提醒和用时。
+安装并登录 SpringSense Homework 后，在 Mac 上打开「多端同步 → 导入作业」，选择「连接并自动导入」。两项自动功能可分别关闭。只核对提交状态时也可手动选择要导入的作业。断开后保留已有提醒和用时。
 
 ## 手机和电脑同步
 

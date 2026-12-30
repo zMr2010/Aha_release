@@ -1,6 +1,6 @@
-# 阿哈提醒 3.4.2
+# 阿哈提醒 3.4.3
 
-[打开网页版](https://aha.517group.cn/) · [下载 Mac 版](https://github.com/zMr2010/Aha_release/releases/tag/v3.4.2)
+[打开网页版](https://aha.517group.cn/) · [下载 Mac 版](https://github.com/zMr2010/Aha_release/releases/tag/v3.4.3)
 
 阿哈提醒把日程、待办和通知放在一起。在「今天」写下要做的事，在「日程」看课表和截止日期，在「记录」里找回原文。只在 Mac 上用提醒，可以跳过注册、飞书和模型配置。
 
@@ -14,15 +14,15 @@
 
 安装镜像会跟随 Finder 浅色和深色外观。Mac 和网页登录时可点眼睛显示密码。设置没有待保存输入时可点面板外关闭。
 
-## Mac 3.4.2 更新
+## Mac 3.4.3 更新
 
-3.4.1 的「重新整理」只用了本机规则。3.4.2 已接入你在阿哈里配置的模型。
+如果上次「重新整理」在中途停下，升级后打开 Mac 的「设置 → 消息整理」，点「继续整理」。阿哈会先在本机核对进度，列出能复用的批次和还要发送的条数。
 
-- **先看范围，再决定是否发送。** 在 Mac 打开「设置 → 消息整理 → 重新整理」，核对模型、消息数和批次。点「确认并整理」后，阿哈才把筛选出的文字按会话分批发给所选服务。自备 API 可能产生费用，共享模型会使用额度。升级不会自动整理。
-- **结合前后文核对课表。** 模型给消息分类、提取重点并识别改期。比如物理群明确把小测改到周五，阿哈会核对原文和课表。周五只有一组匹配的两节连排时，小测就跟着这两节课走。无法确定的改期会留待核对。
-- **中断可继续，完成可撤回。** 出错或取消时保留原结果，已经发出的请求仍可能计费。7 天内重新整理时可以复用符合条件的已完成批次。完成后点「查看分类」，或在设置里「撤回上次整理」。原文、手动修改和后来的新消息都会保留。
+- **只补缺的批次。** 同一账号、模型和消息内容下，7 天内已完成的批次可以复用。确认后，阿哈按会话发送剩余的文字。面板会标明自备 API 或共享额度。自备 API 可能产生费用。
+- **看得见停在哪一批。** 临时限流或服务过载时，阿哈会在允许的情况下等待并重试。请求超时、费用不明或额度受限时会暂停，原有整理结果保持不变。
+- **自己决定怎么完成。** 也可点「使用已完成的结果」，确认用本机规则处理其他消息，不再向模型发送。完成后可查看分类或撤回。原文、手动修改和新消息都会保留。
 
-3.4.1 的 Mac 可直接差量更新，校验不通过时会回退到完整更新包。手机站和安卓同步更新到 3.4.2，整理入口在保存消息的 Mac 上。
+从 Mac 3.4.2 升级时会优先下载差量包，校验失败时改用完整包。升级不会自动整理。手机站和安卓同步更新到 3.4.3，整理入口在保存消息的 Mac 上。
 
 ### 3.4.0 的课堂通知和菜单栏修复
 
@@ -82,22 +82,22 @@
 - 同一条消息里有明确的交付要求时，待办保留要做的事、交付对象和截止时间。点开详情可以核对原文。
 - 本人回复「知道了」可以收起对应的普通知会。待办仍要等交付完成。群里明确说申请表已收齐时，阿哈会结束同群中唯一匹配的提交任务。对象不明、只收齐一部分或提交失败时，会保留任务。
 
-[手机安装页](https://aha.517group.cn/mobile) · [安卓 APK](https://github.com/zMr2010/Aha_release/releases/download/v3.4.2/Aha-Reminders-3.4.2-51-Android.apk) · [安卓校验值](https://github.com/zMr2010/Aha_release/releases/download/v3.4.2/SHA256SUMS-Android)
+[手机安装页](https://aha.517group.cn/mobile) · [安卓 APK](https://github.com/zMr2010/Aha_release/releases/download/v3.4.3/Aha-Reminders-3.4.3-52-Android.apk) · [安卓校验值](https://github.com/zMr2010/Aha_release/releases/download/v3.4.3/SHA256SUMS-Android)
 
 飞书任务和 SpringSense 作业由 Mac 整理。手机通过已连接的 Mac 同步提醒。
 
 ## 安装和升级
 
-**Mac 版 3.4.2（构建 51）** 适用于 macOS 12.3 及以上版本。在苹果菜单的「关于本机」查看芯片或处理器。打开对应的 DMG，把「阿哈提醒」拖到「应用程序」。也可解压同一架构的 ZIP，两种格式选一种即可。
+**Mac 版 3.4.3（构建 52）** 适用于 macOS 12.3 及以上版本。在苹果菜单的「关于本机」查看芯片或处理器。打开对应的 DMG，把「阿哈提醒」拖到「应用程序」。也可解压同一架构的 ZIP，两种格式选一种即可。
 
 | 设备 | 安装镜像 | 压缩包 |
 | --- | --- | --- |
-| Apple 芯片 Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.4.2/Aha-Reminders-3.4.2-macOS-Apple-Silicon.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.4.2/Aha-Reminders-3.4.2-macOS-Apple-Silicon.zip) |
-| Intel Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.4.2/Aha-Reminders-3.4.2-macOS-Intel.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.4.2/Aha-Reminders-3.4.2-macOS-Intel.zip) |
+| Apple 芯片 Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.4.3/Aha-Reminders-3.4.3-macOS-Apple-Silicon.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.4.3/Aha-Reminders-3.4.3-macOS-Apple-Silicon.zip) |
+| Intel Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.4.3/Aha-Reminders-3.4.3-macOS-Intel.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.4.3/Aha-Reminders-3.4.3-macOS-Intel.zip) |
 
-安装包使用固定的自签名证书，未获 Apple 开发者签名与公证。请确认下载来源，使用 `shasum -a 256 文件名` 与 [SHA256SUMS](https://github.com/zMr2010/Aha_release/releases/download/v3.4.2/SHA256SUMS) 核对。首次运行被拦截时，可按 [Apple 官方说明](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)处理，无需关闭系统安全保护。
+安装包使用固定的自签名证书，未获 Apple 开发者签名与公证。请确认下载来源，使用 `shasum -a 256 文件名` 与 [SHA256SUMS](https://github.com/zMr2010/Aha_release/releases/download/v3.4.3/SHA256SUMS) 核对。首次运行被拦截时，可按 [Apple 官方说明](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)处理，无需关闭系统安全保护。
 
-- **3.0.2 至 3.4.1** 打开「设置 → 热更新」，选择「检查更新」。已选择「自动热更」时，阿哈会在后台下载并验证新版，关闭主窗口后等空闲时重启。也可以选择「仅提醒」或「手动」。
+- **3.0.2 至 3.4.2** 打开「设置 → 热更新」，选择「检查更新」。已选择「自动热更」时，阿哈会在后台下载并验证新版，关闭主窗口后等空闲时重启。也可以选择「仅提醒」或「手动」。
 - **3.0.1** 打开「设置 → 软件更新 → 检查更新」，下载后选择「重启并安装」。
 - **3.0.0** 需要手动升级一次。按 ⌘Q 退出后替换原应用，从「应用程序」启动。可在「关于阿哈提醒」确认版本。
 
